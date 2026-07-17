@@ -1,0 +1,16 @@
+{
+  "name": "linger-longer",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild entry.jsx --bundle --minify --define:process.env.NODE_ENV=\"production\" --loader:.jsx=jsx --outfile=bundle.js && node makehtml.js"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "lucide-react": "0.383.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.23.0"
+  }
+}
